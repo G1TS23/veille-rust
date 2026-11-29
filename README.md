@@ -6,7 +6,7 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 
 ---
 
-## Top de la semaine — 28 novembre 2026
+## Top de la semaine — 29 novembre 2026
 
 - [Announcing Rust 1.100.1](https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/)  
   <sub>`rust-blog` · officiel · score 105</sub>  
