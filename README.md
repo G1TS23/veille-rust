@@ -17,27 +17,27 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 - [RUSTSEC-2026-0602: Vulnerability in dryoc](https://rustsec.org/advisories/RUSTSEC-2026-0602.html)  
   <sub>`rustsec` · securite · score 94</sub>  
   Ed25519 signing key pairs with an inconsistent embedded public key are accepted
-- [Rust 1.100.1](https://github.com/rust-lang/rust/releases/tag/1.100.1)  
-  <sub>`rustc-releases` · release · score 90</sub>  
-  library: fix regression where some types were not inferred as having Iterator impls This backports a change to the unstable const version of Iterator, which unintentionally caused existing code to not be seen as implementing Iterator when a valid implementation was present.
-- [RUSTSEC-2026-0603: Vulnerability in dryoc](https://rustsec.org/advisories/RUSTSEC-2026-0603.html)  
+- [RUSTSEC-2026-0605: Vulnerability in sequoia-net](https://rustsec.org/advisories/RUSTSEC-2026-0605.html)  
   <sub>`rustsec` · securite · score 90</sub>  
-  X25519 accepts low-order public keys, yielding session keys computable without a private key
-- [RUSTSEC-2026-0601: Vulnerability in wsts](https://rustsec.org/advisories/RUSTSEC-2026-0601.html)  
+  Unbounded download buffering enables denial of service via malicious HKP or WKD server
+- [RUSTSEC-2026-0604: Vulnerability in sequoia-net](https://rustsec.org/advisories/RUSTSEC-2026-0604.html)  
   <sub>`rustsec` · securite · score 90</sub>  
-  FROST coordinator accepts unvalidated DKG polynomial commitments
-- [RUSTSEC-2026-0600: Vulnerability in kube-client](https://rustsec.org/advisories/RUSTSEC-2026-0600.html)  
+  Following symbolic links when writing to a WKD enables arbitrary file truncation
+- [RUSTSEC-2026-0619: Unsoundness in hipstr](https://rustsec.org/advisories/RUSTSEC-2026-0619.html)  
   <sub>`rustsec` · securite · score 90</sub>  
-  `openssl-tls` trusts OpenSSL&apos;s default CA store in addition to the configured cluster CA
-- [RUSTSEC-2026-0599: Vulnerability in xmloxide](https://rustsec.org/advisories/RUSTSEC-2026-0599.html)  
+  `Local` (`Rc`) backed strings and byte strings are `Send`, allowing data races
+- [RUSTSEC-2026-0606: Vulnerability in openpgp-cert-d](https://rustsec.org/advisories/RUSTSEC-2026-0606.html)  
   <sub>`rustsec` · securite · score 90</sub>  
-  Stack overflow from unbounded recursion in DTD content-model parsing
-- [RUSTSEC-2026-0597: Unsoundness in hugepage-rs](https://rustsec.org/advisories/RUSTSEC-2026-0597.html)  
+  Following symbolic links when updating certificates enables arbitrary file modification
+- [RUSTSEC-2026-0607: Vulnerability in openpgp-cert-d](https://rustsec.org/advisories/RUSTSEC-2026-0607.html)  
   <sub>`rustsec` · securite · score 90</sub>  
-  `hugepage_rs::Box::new` may cause undefined behavior when initializing memory
-- [RUSTSEC-2026-0598: Unsoundness in hugepage-rs](https://rustsec.org/advisories/RUSTSEC-2026-0598.html)  
+  Following a symbolic-linked write lock file enables arbitrary file truncation
+- [RUSTSEC-2026-0608: Vulnerability in openpgp-cert-d](https://rustsec.org/advisories/RUSTSEC-2026-0608.html)  
   <sub>`rustsec` · securite · score 90</sub>  
-  `hugepage_rs::alloc` may cause undefined behavior with zero-sized layouts from safe code
+  Following symbolic links when reading certificates enables information disclosure
+- [RUSTSEC-2026-0620: Vulnerability in curve25519-dalek](https://rustsec.org/advisories/RUSTSEC-2026-0620.html)  
+  <sub>`rustsec` · securite · score 90</sub>  
+  Scalar Multiplication Arithmetic Bug in AVX-512 Backend
 
 ---
 
@@ -50,4 +50,4 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 - `content/digests/` — un digest par jour, publié via Zola sur GitHub Pages.
 - `notes/` — les notes écrites à la main. C'est ce qui distingue ce repo d'un lecteur RSS.
 
-Collecte quotidienne à 06:17 et 08:43 UTC · dernière trouvaille 2026-11-28 15:37 UTC
+Collecte quotidienne à 06:17 et 08:43 UTC · dernière trouvaille 2026-11-29 17:09 UTC
