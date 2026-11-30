@@ -6,7 +6,7 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 
 ---
 
-## Top de la semaine — 29 novembre 2026
+## Top de la semaine — 30 novembre 2026
 
 - [Announcing Rust 1.100.1](https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/)  
   <sub>`rust-blog` · officiel · score 105</sub>  
@@ -17,6 +17,12 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 - [RUSTSEC-2026-0602: Vulnerability in dryoc](https://rustsec.org/advisories/RUSTSEC-2026-0602.html)  
   <sub>`rustsec` · securite · score 94</sub>  
   Ed25519 signing key pairs with an inconsistent embedded public key are accepted
+- [RUSTSEC-2026-0623: wavers is unmaintained](https://rustsec.org/advisories/RUSTSEC-2026-0623.html)  
+  <sub>`rustsec` · securite · score 90</sub>  
+  `wavers` is unmaintained
+- [RUSTSEC-2026-0622: Vulnerability in sad-rsa](https://rustsec.org/advisories/RUSTSEC-2026-0622.html)  
+  <sub>`rustsec` · securite · score 90</sub>  
+  Timing side channel in RSA decryption: time depends on the leading zero bytes of the decrypted value
 - [RUSTSEC-2026-0605: Vulnerability in sequoia-net](https://rustsec.org/advisories/RUSTSEC-2026-0605.html)  
   <sub>`rustsec` · securite · score 90</sub>  
   Unbounded download buffering enables denial of service via malicious HKP or WKD server
@@ -32,12 +38,6 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 - [RUSTSEC-2026-0607: Vulnerability in openpgp-cert-d](https://rustsec.org/advisories/RUSTSEC-2026-0607.html)  
   <sub>`rustsec` · securite · score 90</sub>  
   Following a symbolic-linked write lock file enables arbitrary file truncation
-- [RUSTSEC-2026-0608: Vulnerability in openpgp-cert-d](https://rustsec.org/advisories/RUSTSEC-2026-0608.html)  
-  <sub>`rustsec` · securite · score 90</sub>  
-  Following symbolic links when reading certificates enables information disclosure
-- [RUSTSEC-2026-0620: Vulnerability in curve25519-dalek](https://rustsec.org/advisories/RUSTSEC-2026-0620.html)  
-  <sub>`rustsec` · securite · score 90</sub>  
-  Scalar Multiplication Arithmetic Bug in AVX-512 Backend
 
 ---
 
@@ -50,4 +50,4 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 - `content/digests/` — un digest par jour, publié via Zola sur GitHub Pages.
 - `notes/` — les notes écrites à la main. C'est ce qui distingue ce repo d'un lecteur RSS.
 
-Collecte quotidienne à 06:17 et 08:43 UTC · dernière trouvaille 2026-11-29 17:09 UTC
+Collecte quotidienne à 06:17 et 08:43 UTC · dernière trouvaille 2026-11-30 19:21 UTC
