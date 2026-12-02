@@ -6,7 +6,7 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 
 ---
 
-## Top de la semaine — 30 novembre 2026
+## Top de la semaine — 2 décembre 2026
 
 - [Announcing Rust 1.100.1](https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/)  
   <sub>`rust-blog` · officiel · score 105</sub>  
@@ -17,6 +17,15 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 - [RUSTSEC-2026-0602: Vulnerability in dryoc](https://rustsec.org/advisories/RUSTSEC-2026-0602.html)  
   <sub>`rustsec` · securite · score 94</sub>  
   Ed25519 signing key pairs with an inconsistent embedded public key are accepted
+- [RUSTSEC-2026-0625: Vulnerability in libcrux-ecdsa](https://rustsec.org/advisories/RUSTSEC-2026-0625.html)  
+  <sub>`rustsec` · securite · score 90</sub>  
+  Timing side channel in P-256 scalar validation leaks leading zero bytes of nonces and signing keys
+- [RUSTSEC-2026-0624: Vulnerability in sevenz-rust2](https://rustsec.org/advisories/RUSTSEC-2026-0624.html)  
+  <sub>`rustsec` · securite · score 90</sub>  
+  Extraction could write files outside the destination directory
+- [RUSTSEC-2026-0626: Vulnerability in snow](https://rustsec.org/advisories/RUSTSEC-2026-0626.html)  
+  <sub>`rustsec` · securite · score 90</sub>  
+  `HandshakeState` error rollback does not restore the `CipherState`, leading to unauthenticated DoS and potential encrypted public key leak
 - [RUSTSEC-2026-0623: wavers is unmaintained](https://rustsec.org/advisories/RUSTSEC-2026-0623.html)  
   <sub>`rustsec` · securite · score 90</sub>  
   `wavers` is unmaintained
@@ -29,15 +38,6 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 - [RUSTSEC-2026-0604: Vulnerability in sequoia-net](https://rustsec.org/advisories/RUSTSEC-2026-0604.html)  
   <sub>`rustsec` · securite · score 90</sub>  
   Following symbolic links when writing to a WKD enables arbitrary file truncation
-- [RUSTSEC-2026-0619: Unsoundness in hipstr](https://rustsec.org/advisories/RUSTSEC-2026-0619.html)  
-  <sub>`rustsec` · securite · score 90</sub>  
-  `Local` (`Rc`) backed strings and byte strings are `Send`, allowing data races
-- [RUSTSEC-2026-0606: Vulnerability in openpgp-cert-d](https://rustsec.org/advisories/RUSTSEC-2026-0606.html)  
-  <sub>`rustsec` · securite · score 90</sub>  
-  Following symbolic links when updating certificates enables arbitrary file modification
-- [RUSTSEC-2026-0607: Vulnerability in openpgp-cert-d](https://rustsec.org/advisories/RUSTSEC-2026-0607.html)  
-  <sub>`rustsec` · securite · score 90</sub>  
-  Following a symbolic-linked write lock file enables arbitrary file truncation
 
 ---
 
@@ -50,4 +50,4 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 - `content/digests/` — un digest par jour, publié via Zola sur GitHub Pages.
 - `notes/` — les notes écrites à la main. C'est ce qui distingue ce repo d'un lecteur RSS.
 
-Collecte quotidienne à 06:17 et 08:43 UTC · dernière trouvaille 2026-11-30 21:39 UTC
+Collecte quotidienne à 06:17 et 08:43 UTC · dernière trouvaille 2026-12-02 02:44 UTC
