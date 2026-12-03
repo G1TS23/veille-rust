@@ -23,6 +23,9 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 - [RUSTSEC-2026-0602: Vulnerability in dryoc](https://rustsec.org/advisories/RUSTSEC-2026-0602.html)  
   <sub>`rustsec` · securite · score 94</sub>  
   Ed25519 signing key pairs with an inconsistent embedded public key are accepted
+- [RUSTSEC-2026-0628: Vulnerability in calamine](https://rustsec.org/advisories/RUSTSEC-2026-0628.html)  
+  <sub>`rustsec` · securite · score 90</sub>  
+  calamine: crafted .xls / .xlsb / .ods files cause panics and unbounded allocations (DoS)
 - [RUSTSEC-2025-0174: cargo-component is unmaintained](https://rustsec.org/advisories/RUSTSEC-2025-0174.html)  
   <sub>`rustsec` · securite · score 90</sub>  
   cargo-component is unmaintained
@@ -35,9 +38,6 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 - [RUSTSEC-2026-0626: Vulnerability in snow](https://rustsec.org/advisories/RUSTSEC-2026-0626.html)  
   <sub>`rustsec` · securite · score 90</sub>  
   `HandshakeState` error rollback does not restore the `CipherState`, leading to unauthenticated DoS and potential encrypted public key leak
-- [RUSTSEC-2026-0623: wavers is unmaintained](https://rustsec.org/advisories/RUSTSEC-2026-0623.html)  
-  <sub>`rustsec` · securite · score 90</sub>  
-  `wavers` is unmaintained
 
 ---
 
@@ -50,4 +50,4 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 - `content/digests/` — un digest par jour, publié via Zola sur GitHub Pages.
 - `notes/` — les notes écrites à la main. C'est ce qui distingue ce repo d'un lecteur RSS.
 
-Collecte quotidienne à 06:17 et 08:43 UTC · dernière trouvaille 2026-12-03 07:32 UTC
+Collecte quotidienne à 06:17 et 08:43 UTC · dernière trouvaille 2026-12-03 10:37 UTC
