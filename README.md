@@ -14,15 +14,9 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 - [This Week in Rust 680](https://this-week-in-rust.org/blog/2026/12/02/this-week-in-rust-680/)  
   <sub>`twir` · newsletter, must-read · score 100</sub>  
   Hello and welcome to another issue of This Week in Rust! Rust is a programming language empowering everyone to build reliable and efficient software. This is a weekly summary of its progress and community. Want something mentioned? Tag us at @thisweekinrust.bsky.social on Bluesky or @ThisWeekinRust on mastodon.social,…
-- [This Week in Rust 679](https://this-week-in-rust.org/blog/2026/11/25/this-week-in-rust-679/)  
-  <sub>`twir` · newsletter, must-read · score 100</sub>  
-  Hello and welcome to another issue of This Week in Rust! Rust is a programming language empowering everyone to build reliable and efficient software. This is a weekly summary of its progress and community. Want something mentioned? Tag us at @thisweekinrust.bsky.social on Bluesky or @ThisWeekinRust on mastodon.social,…
 - [RUSTSEC-2026-0627: cap-async-std is unmaintained](https://rustsec.org/advisories/RUSTSEC-2026-0627.html)  
   <sub>`rustsec` · securite · score 98</sub>  
   `cap-async-std` has been discontinued
-- [RUSTSEC-2026-0602: Vulnerability in dryoc](https://rustsec.org/advisories/RUSTSEC-2026-0602.html)  
-  <sub>`rustsec` · securite · score 94</sub>  
-  Ed25519 signing key pairs with an inconsistent embedded public key are accepted
 - [RUSTSEC-2026-0628: Vulnerability in calamine](https://rustsec.org/advisories/RUSTSEC-2026-0628.html)  
   <sub>`rustsec` · securite · score 90</sub>  
   calamine: crafted .xls / .xlsb / .ods files cause panics and unbounded allocations (DoS)
@@ -38,6 +32,12 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 - [RUSTSEC-2026-0626: Vulnerability in snow](https://rustsec.org/advisories/RUSTSEC-2026-0626.html)  
   <sub>`rustsec` · securite · score 90</sub>  
   `HandshakeState` error rollback does not restore the `CipherState`, leading to unauthenticated DoS and potential encrypted public key leak
+- [RUSTSEC-2026-0623: wavers is unmaintained](https://rustsec.org/advisories/RUSTSEC-2026-0623.html)  
+  <sub>`rustsec` · securite · score 90</sub>  
+  `wavers` is unmaintained
+- [RUSTSEC-2026-0622: Vulnerability in sad-rsa](https://rustsec.org/advisories/RUSTSEC-2026-0622.html)  
+  <sub>`rustsec` · securite · score 90</sub>  
+  Timing side channel in RSA decryption: time depends on the leading zero bytes of the decrypted value
 
 ---
 
