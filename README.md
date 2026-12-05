@@ -6,38 +6,38 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 
 ---
 
-## Top de la semaine — 4 décembre 2026
+## Top de la semaine — 5 décembre 2026
 
-- [Announcing Rust 1.100.1](https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/)  
-  <sub>`rust-blog` · officiel · score 105</sub>  
-  The Rust team has published a new point release of Rust, 1.100.1. Rust is a programming language that is empowering everyone to build reliable and efficient software. If you have a previous version of Rust installed via rustup, getting Rust 1.100.1 is as easy as: $ rustup update stable If you don't have it already,…
+- [RUSTSEC-2026-0644: Vulnerability in wasmtime](https://rustsec.org/advisories/RUSTSEC-2026-0644.html)  
+  <sub>`rustsec` · securite · score 102</sub>  
+  Guest-triggered host abort from component-model async internal errors
+- [RUSTSEC-2026-0645: Vulnerability in wasmtime](https://rustsec.org/advisories/RUSTSEC-2026-0645.html)  
+  <sub>`rustsec` · securite · score 102</sub>  
+  Dangling TLS store pointer when unknown async import stub drops a resource
 - [This Week in Rust 680](https://this-week-in-rust.org/blog/2026/12/02/this-week-in-rust-680/)  
   <sub>`twir` · newsletter, must-read · score 100</sub>  
   Hello and welcome to another issue of This Week in Rust! Rust is a programming language empowering everyone to build reliable and efficient software. This is a weekly summary of its progress and community. Want something mentioned? Tag us at @thisweekinrust.bsky.social on Bluesky or @ThisWeekinRust on mastodon.social,…
 - [RUSTSEC-2026-0627: cap-async-std is unmaintained](https://rustsec.org/advisories/RUSTSEC-2026-0627.html)  
   <sub>`rustsec` · securite · score 98</sub>  
   `cap-async-std` has been discontinued
-- [RUSTSEC-2026-0628: Vulnerability in calamine](https://rustsec.org/advisories/RUSTSEC-2026-0628.html)  
-  <sub>`rustsec` · securite · score 90</sub>  
-  calamine: crafted .xls / .xlsb / .ods files cause panics and unbounded allocations (DoS)
-- [RUSTSEC-2025-0174: cargo-component is unmaintained](https://rustsec.org/advisories/RUSTSEC-2025-0174.html)  
-  <sub>`rustsec` · securite · score 90</sub>  
-  cargo-component is unmaintained
-- [RUSTSEC-2026-0625: Vulnerability in libcrux-ecdsa](https://rustsec.org/advisories/RUSTSEC-2026-0625.html)  
-  <sub>`rustsec` · securite · score 90</sub>  
-  Timing side channel in P-256 scalar validation leaks leading zero bytes of nonces and signing keys
-- [RUSTSEC-2026-0624: Vulnerability in sevenz-rust2](https://rustsec.org/advisories/RUSTSEC-2026-0624.html)  
-  <sub>`rustsec` · securite · score 90</sub>  
-  Extraction could write files outside the destination directory
-- [RUSTSEC-2026-0626: Vulnerability in snow](https://rustsec.org/advisories/RUSTSEC-2026-0626.html)  
-  <sub>`rustsec` · securite · score 90</sub>  
-  `HandshakeState` error rollback does not restore the `CipherState`, leading to unauthenticated DoS and potential encrypted public key leak
-- [RUSTSEC-2026-0623: wavers is unmaintained](https://rustsec.org/advisories/RUSTSEC-2026-0623.html)  
-  <sub>`rustsec` · securite · score 90</sub>  
-  `wavers` is unmaintained
-- [RUSTSEC-2026-0622: Vulnerability in sad-rsa](https://rustsec.org/advisories/RUSTSEC-2026-0622.html)  
-  <sub>`rustsec` · securite · score 90</sub>  
-  Timing side channel in RSA decryption: time depends on the leading zero bytes of the decrypted value
+- [RUSTSEC-2026-0629: Vulnerability in wasmtime-wasi-http](https://rustsec.org/advisories/RUSTSEC-2026-0629.html)  
+  <sub>`rustsec` · securite · score 94</sub>  
+  wasi-http p2: body writes past Content-Length fail but are still sent
+- [RUSTSEC-2026-0630: Vulnerability in wasmtime-wasi-http](https://rustsec.org/advisories/RUSTSEC-2026-0630.html)  
+  <sub>`rustsec` · securite · score 94</sub>  
+  wasi-http p3: guest can overflow host stack via nested BodyWithPrefix
+- [RUSTSEC-2026-0632: Vulnerability in wasmtime-wasi-http](https://rustsec.org/advisories/RUSTSEC-2026-0632.html)  
+  <sub>`rustsec` · securite · score 94</sub>  
+  wasi-http p3: guest body shorter than content-length can end without error
+- [RUSTSEC-2026-0631: Vulnerability in wasmtime-wasi-http](https://rustsec.org/advisories/RUSTSEC-2026-0631.html)  
+  <sub>`rustsec` · securite · score 94</sub>  
+  wasmtime-wasi-http: Guest setting many header names can result in host panic in hyper
+- [RUSTSEC-2026-0647: Vulnerability in wasmtime](https://rustsec.org/advisories/RUSTSEC-2026-0647.html)  
+  <sub>`rustsec` · securite · score 94</sub>  
+  Panic from reusing subtask id from canceled task
+- [RUSTSEC-2026-0642: Vulnerability in wasmtime](https://rustsec.org/advisories/RUSTSEC-2026-0642.html)  
+  <sub>`rustsec` · securite · score 94</sub>  
+  Stale stack limit on cross-thread re-entry allows guest to overflow stack
 
 ---
 
@@ -50,4 +50,4 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 - `content/digests/` — un digest par jour, publié via Zola sur GitHub Pages.
 - `notes/` — les notes écrites à la main. C'est ce qui distingue ce repo d'un lecteur RSS.
 
-Collecte quotidienne à 06:17 et 08:43 UTC · dernière trouvaille 2026-12-04 14:55 UTC
+Collecte quotidienne à 06:17 et 08:43 UTC · dernière trouvaille 2026-12-05 15:41 UTC
