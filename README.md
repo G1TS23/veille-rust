@@ -6,7 +6,7 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 
 ---
 
-## Top de la semaine — 6 décembre 2026
+## Top de la semaine — 7 décembre 2026
 
 - [RUSTSEC-2026-0644: Vulnerability in wasmtime](https://rustsec.org/advisories/RUSTSEC-2026-0644.html)  
   <sub>`rustsec` · securite · score 102</sub>  
@@ -20,6 +20,9 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 - [RUSTSEC-2026-0627: cap-async-std is unmaintained](https://rustsec.org/advisories/RUSTSEC-2026-0627.html)  
   <sub>`rustsec` · securite · score 98</sub>  
   `cap-async-std` has been discontinued
+- [RUSTSEC-2026-0656: Vulnerability in starship](https://rustsec.org/advisories/RUSTSEC-2026-0656.html)  
+  <sub>`rustsec` · securite · score 95</sub>  
+  Starship Rust module can execute a compiler path controlled by a project
 - [RUSTSEC-2026-0629: Vulnerability in wasmtime-wasi-http](https://rustsec.org/advisories/RUSTSEC-2026-0629.html)  
   <sub>`rustsec` · securite · score 94</sub>  
   wasi-http p2: body writes past Content-Length fail but are still sent
@@ -35,9 +38,6 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 - [RUSTSEC-2026-0647: Vulnerability in wasmtime](https://rustsec.org/advisories/RUSTSEC-2026-0647.html)  
   <sub>`rustsec` · securite · score 94</sub>  
   Panic from reusing subtask id from canceled task
-- [RUSTSEC-2026-0642: Vulnerability in wasmtime](https://rustsec.org/advisories/RUSTSEC-2026-0642.html)  
-  <sub>`rustsec` · securite · score 94</sub>  
-  Stale stack limit on cross-thread re-entry allows guest to overflow stack
 
 ---
 
@@ -50,4 +50,4 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 - `content/digests/` — un digest par jour, publié via Zola sur GitHub Pages.
 - `notes/` — les notes écrites à la main. C'est ce qui distingue ce repo d'un lecteur RSS.
 
-Collecte quotidienne à 06:17 et 08:43 UTC · dernière trouvaille 2026-12-06 17:26 UTC
+Collecte quotidienne à 06:17 et 08:43 UTC · dernière trouvaille 2026-12-07 19:44 UTC
