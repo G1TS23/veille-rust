@@ -6,7 +6,7 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 
 ---
 
-## Top de la semaine — 11 décembre 2026
+## Top de la semaine — 12 décembre 2026
 
 - [RUSTSEC-2026-0644: Vulnerability in wasmtime](https://rustsec.org/advisories/RUSTSEC-2026-0644.html)  
   <sub>`rustsec` · securite · score 102</sub>  
