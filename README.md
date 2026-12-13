@@ -6,7 +6,7 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 
 ---
 
-## Top de la semaine — 12 décembre 2026
+## Top de la semaine — 13 décembre 2026
 
 - [This Week in Rust 681](https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/)  
   <sub>`twir` · newsletter, must-read · score 100</sub>  
