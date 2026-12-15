@@ -6,38 +6,38 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 
 ---
 
-## Top de la semaine — 14 décembre 2026
+## Top de la semaine — 15 décembre 2026
 
 - [This Week in Rust 681](https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/)  
   <sub>`twir` · newsletter, must-read · score 100</sub>  
   Hello and welcome to another issue of This Week in Rust! Rust is a programming language empowering everyone to build reliable and efficient software. This is a weekly summary of its progress and community. Want something mentioned? Tag us at @thisweekinrust.bsky.social on Bluesky or @ThisWeekinRust on mastodon.social,…
-- [RUSTSEC-2026-0656: Vulnerability in starship](https://rustsec.org/advisories/RUSTSEC-2026-0656.html)  
-  <sub>`rustsec` · securite · score 95</sub>  
-  Starship Rust module can execute a compiler path controlled by a project
 - [RUSTSEC-2026-0667: Vulnerability in lettre](https://rustsec.org/advisories/RUSTSEC-2026-0667.html)  
   <sub>`rustsec` · securite · score 94</sub>  
   Predictable MIME boundaries on `wasm32-unknown-unknown` allow MIME part injection
-- [RUSTSEC-2026-0672: Vulnerability in oxml](https://rustsec.org/advisories/RUSTSEC-2026-0672.html)  
+- [RUSTSEC-2026-0673: Vulnerability in slack-morphism](https://rustsec.org/advisories/RUSTSEC-2026-0673.html)  
   <sub>`rustsec` · securite · score 90</sub>  
-  Denial of service through DTD entity references
-- [RUSTSEC-2026-0663: Vulnerability in gotatun](https://rustsec.org/advisories/RUSTSEC-2026-0663.html)  
+  Signature verification errors disclose the valid request HMAC
+- [RUSTSEC-2026-0677: bsr58 contained malicious code](https://rustsec.org/advisories/RUSTSEC-2026-0677.html)  
   <sub>`rustsec` · securite · score 90</sub>  
-  gotatun: oversized UDP datagram stops inbound processing on Windows
-- [RUSTSEC-2026-0664: Vulnerability in ark-crypto-primitives](https://rustsec.org/advisories/RUSTSEC-2026-0664.html)  
+  `bsr58` was removed from crates.io for malicious code
+- [RUSTSEC-2026-0678: hesk contained malicious code](https://rustsec.org/advisories/RUSTSEC-2026-0678.html)  
   <sub>`rustsec` · securite · score 90</sub>  
-  `MultiPath::verify` accepts Merkle multi-proofs in which only the first opening is valid
-- [RUSTSEC-2026-0666: Vulnerability in lettre](https://rustsec.org/advisories/RUSTSEC-2026-0666.html)  
+  `hesk` was removed from crates.io for malicious code
+- [RUSTSEC-2026-0674: Vulnerability in uu_split](https://rustsec.org/advisories/RUSTSEC-2026-0674.html)  
   <sub>`rustsec` · securite · score 90</sub>  
-  Quadratic conversion of line endings allows denial of service
-- [RUSTSEC-2026-0668: Vulnerability in lettre](https://rustsec.org/advisories/RUSTSEC-2026-0668.html)  
+  `split` can truncate a file swapped in after its input/output check
+- [RUSTSEC-2026-0679: basek contained malicious code](https://rustsec.org/advisories/RUSTSEC-2026-0679.html)  
   <sub>`rustsec` · securite · score 90</sub>  
-  CR and LF in custom header names allow header injection
-- [RUSTSEC-2026-0665: Vulnerability in lettre](https://rustsec.org/advisories/RUSTSEC-2026-0665.html)  
+  `basek` was removed from crates.io for malicious code
+- [RUSTSEC-2026-0680: pathfold contained malicious code](https://rustsec.org/advisories/RUSTSEC-2026-0680.html)  
   <sub>`rustsec` · securite · score 90</sub>  
-  Path traversal in `FileTransport::read` allows reading emails outside of its directory
-- [RUSTSEC-2026-0669: Vulnerability in lettre](https://rustsec.org/advisories/RUSTSEC-2026-0669.html)  
+  `pathfold` was removed from crates.io for malicious code
+- [RUSTSEC-2026-0676: Vulnerability in s2n-quic](https://rustsec.org/advisories/RUSTSEC-2026-0676.html)  
   <sub>`rustsec` · securite · score 90</sub>  
-  Line breaks in SMTP command arguments allow SMTP command injection
+  Resource exhaustion via crafted QUIC frames
+- [RUSTSEC-2026-0681: toxid contained malicious code](https://rustsec.org/advisories/RUSTSEC-2026-0681.html)  
+  <sub>`rustsec` · securite · score 90</sub>  
+  `toxid` was removed from crates.io for malicious code
 
 ---
 
@@ -50,4 +50,4 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 - `content/digests/` — un digest par jour, publié via Zola sur GitHub Pages.
 - `notes/` — les notes écrites à la main. C'est ce qui distingue ce repo d'un lecteur RSS.
 
-Collecte quotidienne à 06:17 et 08:43 UTC · dernière trouvaille 2026-12-14 00:06 UTC
+Collecte quotidienne à 06:17 et 08:43 UTC · dernière trouvaille 2026-12-15 01:56 UTC
