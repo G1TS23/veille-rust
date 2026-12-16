@@ -6,7 +6,7 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 
 ---
 
-## Top de la semaine — 15 décembre 2026
+## Top de la semaine — 16 décembre 2026
 
 - [This Week in Rust 681](https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/)  
   <sub>`twir` · newsletter, must-read · score 100</sub>  
@@ -14,6 +14,9 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 - [RUSTSEC-2026-0667: Vulnerability in lettre](https://rustsec.org/advisories/RUSTSEC-2026-0667.html)  
   <sub>`rustsec` · securite · score 94</sub>  
   Predictable MIME boundaries on `wasm32-unknown-unknown` allow MIME part injection
+- [RUSTSEC-2026-0682: Vulnerability in fips204](https://rustsec.org/advisories/RUSTSEC-2026-0682.html)  
+  <sub>`rustsec` · securite · score 90</sub>  
+  Possible 32-bit overflow in ML-DSA verification; no triggering input known
 - [RUSTSEC-2026-0673: Vulnerability in slack-morphism](https://rustsec.org/advisories/RUSTSEC-2026-0673.html)  
   <sub>`rustsec` · securite · score 90</sub>  
   Signature verification errors disclose the valid request HMAC
@@ -35,9 +38,6 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 - [RUSTSEC-2026-0676: Vulnerability in s2n-quic](https://rustsec.org/advisories/RUSTSEC-2026-0676.html)  
   <sub>`rustsec` · securite · score 90</sub>  
   Resource exhaustion via crafted QUIC frames
-- [RUSTSEC-2026-0681: toxid contained malicious code](https://rustsec.org/advisories/RUSTSEC-2026-0681.html)  
-  <sub>`rustsec` · securite · score 90</sub>  
-  `toxid` was removed from crates.io for malicious code
 
 ---
 
@@ -50,4 +50,4 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 - `content/digests/` — un digest par jour, publié via Zola sur GitHub Pages.
 - `notes/` — les notes écrites à la main. C'est ce qui distingue ce repo d'un lecteur RSS.
 
-Collecte quotidienne à 06:17 et 08:43 UTC · dernière trouvaille 2026-12-15 05:38 UTC
+Collecte quotidienne à 06:17 et 08:43 UTC · dernière trouvaille 2026-12-16 02:24 UTC
