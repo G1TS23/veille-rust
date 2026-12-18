@@ -6,20 +6,23 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 
 ---
 
-## Top de la semaine — 17 décembre 2026
+## Top de la semaine — 18 décembre 2026
 
 - [Announcing rustup 1.29.4](https://blog.rust-lang.org/2026/12/17/Rustup-1.29.4/)  
   <sub>`rust-blog` · officiel · score 105</sub>  
   The rustup team has published a new point release of rustup, 1.29.4. Rustup is the recommended tool to install Rust, a programming language that empowers everyone to build reliable and efficient software. What's new in rustup 1.29.4 This is a small release which brings the following changes: rustls and OpenSSL are…
+- [RUSTSEC-2026-0691: Vulnerability in wasmtime](https://rustsec.org/advisories/RUSTSEC-2026-0691.html)  
+  <sub>`rustsec` · securite · score 102</sub>  
+  Nested Wasm entry on an async fiber gets a fresh stack limit, guest can abort host
 - [This Week in Rust 682](https://this-week-in-rust.org/blog/2026/12/16/this-week-in-rust-682/)  
   <sub>`twir` · newsletter, must-read · score 100</sub>  
   Hello and welcome to another issue of This Week in Rust! Rust is a programming language empowering everyone to build reliable and efficient software. This is a weekly summary of its progress and community. Want something mentioned? Tag us at @thisweekinrust.bsky.social on Bluesky or @ThisWeekinRust on mastodon.social,…
-- [This Week in Rust 681](https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/)  
-  <sub>`twir` · newsletter, must-read · score 100</sub>  
-  Hello and welcome to another issue of This Week in Rust! Rust is a programming language empowering everyone to build reliable and efficient software. This is a weekly summary of its progress and community. Want something mentioned? Tag us at @thisweekinrust.bsky.social on Bluesky or @ThisWeekinRust on mastodon.social,…
-- [RUSTSEC-2026-0667: Vulnerability in lettre](https://rustsec.org/advisories/RUSTSEC-2026-0667.html)  
+- [RUSTSEC-2026-0693: Vulnerability in wasmtime](https://rustsec.org/advisories/RUSTSEC-2026-0693.html)  
   <sub>`rustsec` · securite · score 94</sub>  
-  Predictable MIME boundaries on `wasm32-unknown-unknown` allow MIME part injection
+  GC on another thread misses Wasm stack roots and corrupts GC heap leading to host panic
+- [RUSTSEC-2026-0692: Vulnerability in wasmtime](https://rustsec.org/advisories/RUSTSEC-2026-0692.html)  
+  <sub>`rustsec` · securite · score 94</sub>  
+  Winch: `table.copy`, `table.fill` and `table.init` desynchronise the native stack pointer, which can let a guest corrupt host memory
 - [RUSTSEC-2026-0688: numkeys-types contained malicious code](https://rustsec.org/advisories/RUSTSEC-2026-0688.html)  
   <sub>`rustsec` · securite · score 90</sub>  
   `numkeys-types` was removed from crates.io for malicious code
@@ -35,9 +38,6 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 - [RUSTSEC-2026-0687: numkeys-crypto contained malicious code](https://rustsec.org/advisories/RUSTSEC-2026-0687.html)  
   <sub>`rustsec` · securite · score 90</sub>  
   `numkeys-crypto` was removed from crates.io for malicious code
-- [RUSTSEC-2026-0683: crate-seal contained malicious code](https://rustsec.org/advisories/RUSTSEC-2026-0683.html)  
-  <sub>`rustsec` · securite · score 90</sub>  
-  `crate-seal` was removed from crates.io for malicious code
 
 ---
 
@@ -50,4 +50,4 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 - `content/digests/` — un digest par jour, publié via Zola sur GitHub Pages.
 - `notes/` — les notes écrites à la main. C'est ce qui distingue ce repo d'un lecteur RSS.
 
-Collecte quotidienne à 06:17 et 08:43 UTC · dernière trouvaille 2026-12-17 15:21 UTC
+Collecte quotidienne à 06:17 et 08:43 UTC · dernière trouvaille 2026-12-18 12:53 UTC
