@@ -6,7 +6,7 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 
 ---
 
-## Top de la semaine — 18 décembre 2026
+## Top de la semaine — 19 décembre 2026
 
 - [Announcing rustup 1.29.4](https://blog.rust-lang.org/2026/12/17/Rustup-1.29.4/)  
   <sub>`rust-blog` · officiel · score 105</sub>  
@@ -14,6 +14,9 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 - [RUSTSEC-2026-0691: Vulnerability in wasmtime](https://rustsec.org/advisories/RUSTSEC-2026-0691.html)  
   <sub>`rustsec` · securite · score 102</sub>  
   Nested Wasm entry on an async fiber gets a fresh stack limit, guest can abort host
+- [crates.io: API changes for crate versions](https://blog.rust-lang.org/2026/12/18/crates-io-api-crate-versions/)  
+  <sub>`rust-blog` · officiel · score 100</sub>  
+  TL;DR On 2027-02-01, GET /api/v1/crates/{name} will stop returning versions, keywords and categories by default. On the same day, GET /api/v1/crates/{name}/versions will always be paginated, with 10 versions per page by default. API clients that ignore meta.next_page will silently miss versions after this change. If…
 - [This Week in Rust 682](https://this-week-in-rust.org/blog/2026/12/16/this-week-in-rust-682/)  
   <sub>`twir` · newsletter, must-read · score 100</sub>  
   Hello and welcome to another issue of This Week in Rust! Rust is a programming language empowering everyone to build reliable and efficient software. This is a weekly summary of its progress and community. Want something mentioned? Tag us at @thisweekinrust.bsky.social on Bluesky or @ThisWeekinRust on mastodon.social,…
@@ -35,9 +38,6 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 - [RUSTSEC-2026-0690: numkeys-core contained malicious code](https://rustsec.org/advisories/RUSTSEC-2026-0690.html)  
   <sub>`rustsec` · securite · score 90</sub>  
   `numkeys-core` was removed from crates.io for malicious code
-- [RUSTSEC-2026-0687: numkeys-crypto contained malicious code](https://rustsec.org/advisories/RUSTSEC-2026-0687.html)  
-  <sub>`rustsec` · securite · score 90</sub>  
-  `numkeys-crypto` was removed from crates.io for malicious code
 
 ---
 
@@ -50,4 +50,4 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 - `content/digests/` — un digest par jour, publié via Zola sur GitHub Pages.
 - `notes/` — les notes écrites à la main. C'est ce qui distingue ce repo d'un lecteur RSS.
 
-Collecte quotidienne à 06:17 et 08:43 UTC · dernière trouvaille 2026-12-18 15:17 UTC
+Collecte quotidienne à 06:17 et 08:43 UTC · dernière trouvaille 2026-12-19 12:19 UTC
