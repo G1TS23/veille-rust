@@ -6,7 +6,7 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 
 ---
 
-## Top de la semaine — 19 décembre 2026
+## Top de la semaine — 20 décembre 2026
 
 - [Announcing rustup 1.29.4](https://blog.rust-lang.org/2026/12/17/Rustup-1.29.4/)  
   <sub>`rust-blog` · officiel · score 105</sub>  
@@ -26,6 +26,9 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 - [RUSTSEC-2026-0692: Vulnerability in wasmtime](https://rustsec.org/advisories/RUSTSEC-2026-0692.html)  
   <sub>`rustsec` · securite · score 94</sub>  
   Winch: `table.copy`, `table.fill` and `table.init` desynchronise the native stack pointer, which can let a guest corrupt host memory
+- [RUSTSEC-2026-0694: Vulnerability in ws_stream_tungstenite](https://rustsec.org/advisories/RUSTSEC-2026-0694.html)  
+  <sub>`rustsec` · securite · score 90</sub>  
+  Stack overflow when the remote sends many messages without data
 - [RUSTSEC-2026-0688: numkeys-types contained malicious code](https://rustsec.org/advisories/RUSTSEC-2026-0688.html)  
   <sub>`rustsec` · securite · score 90</sub>  
   `numkeys-types` was removed from crates.io for malicious code
@@ -35,9 +38,6 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 - [RUSTSEC-2026-0689: numkeys contained malicious code](https://rustsec.org/advisories/RUSTSEC-2026-0689.html)  
   <sub>`rustsec` · securite · score 90</sub>  
   `numkeys` was removed from crates.io for malicious code
-- [RUSTSEC-2026-0690: numkeys-core contained malicious code](https://rustsec.org/advisories/RUSTSEC-2026-0690.html)  
-  <sub>`rustsec` · securite · score 90</sub>  
-  `numkeys-core` was removed from crates.io for malicious code
 
 ---
 
@@ -50,4 +50,4 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 - `content/digests/` — un digest par jour, publié via Zola sur GitHub Pages.
 - `notes/` — les notes écrites à la main. C'est ce qui distingue ce repo d'un lecteur RSS.
 
-Collecte quotidienne à 06:17 et 08:43 UTC · dernière trouvaille 2026-12-19 14:36 UTC
+Collecte quotidienne à 06:17 et 08:43 UTC · dernière trouvaille 2026-12-20 12:26 UTC
