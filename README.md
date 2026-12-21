@@ -26,18 +26,18 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 - [RUSTSEC-2026-0692: Vulnerability in wasmtime](https://rustsec.org/advisories/RUSTSEC-2026-0692.html)  
   <sub>`rustsec` · securite · score 94</sub>  
   Winch: `table.copy`, `table.fill` and `table.init` desynchronise the native stack pointer, which can let a guest corrupt host memory
-- [RUSTSEC-2026-0695: issuer-node contained malicious code](https://rustsec.org/advisories/RUSTSEC-2026-0695.html)  
+- [RUSTSEC-2026-0699: Vulnerability in matrix-sdk-crypto](https://rustsec.org/advisories/RUSTSEC-2026-0699.html)  
   <sub>`rustsec` · securite · score 90</sub>  
-  `issuer-node` was removed from crates.io for malicious code
-- [RUSTSEC-2026-0696: numkeys-node contained malicious code](https://rustsec.org/advisories/RUSTSEC-2026-0696.html)  
+  Additional unverified keys are allowed in a user identity to act as a master-signing key
+- [RUSTSEC-2026-0700: Vulnerability in matrix-sdk-crypto](https://rustsec.org/advisories/RUSTSEC-2026-0700.html)  
   <sub>`rustsec` · securite · score 90</sub>  
-  `numkeys-node` was removed from crates.io for malicious code
-- [RUSTSEC-2026-0698: tessera-tool contained malicious code](https://rustsec.org/advisories/RUSTSEC-2026-0698.html)  
+  An in-progress emoji (SAS) verification can be replaced with a different one
+- [RUSTSEC-2026-0702: Vulnerability in matrix-sdk-crypto](https://rustsec.org/advisories/RUSTSEC-2026-0702.html)  
   <sub>`rustsec` · securite · score 90</sub>  
-  `tessera-tool` was removed from crates.io for malicious code
-- [RUSTSEC-2026-0697: numkeys-cli contained malicious code](https://rustsec.org/advisories/RUSTSEC-2026-0697.html)  
+  Entering the recovery key may mark a homeserver-supplied cross-signing identity as verified
+- [RUSTSEC-2026-0701: Vulnerability in matrix-sdk-crypto](https://rustsec.org/advisories/RUSTSEC-2026-0701.html)  
   <sub>`rustsec` · securite · score 90</sub>  
-  `numkeys-cli` was removed from crates.io for malicious code
+  A malicious homeserver can inject its own master signing key during QR verification of own devices
 
 ---
 
@@ -50,4 +50,4 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 - `content/digests/` — un digest par jour, publié via Zola sur GitHub Pages.
 - `notes/` — les notes écrites à la main. C'est ce qui distingue ce repo d'un lecteur RSS.
 
-Collecte quotidienne à 06:17 et 08:43 UTC · dernière trouvaille 2026-12-21 15:32 UTC
+Collecte quotidienne à 06:17 et 08:43 UTC · dernière trouvaille 2026-12-21 18:11 UTC
