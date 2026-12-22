@@ -6,7 +6,7 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 
 ---
 
-## Top de la semaine — 21 décembre 2026
+## Top de la semaine — 22 décembre 2026
 
 - [Announcing rustup 1.29.4](https://blog.rust-lang.org/2026/12/17/Rustup-1.29.4/)  
   <sub>`rust-blog` · officiel · score 105</sub>  
@@ -20,24 +20,24 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 - [This Week in Rust 682](https://this-week-in-rust.org/blog/2026/12/16/this-week-in-rust-682/)  
   <sub>`twir` · newsletter, must-read · score 100</sub>  
   Hello and welcome to another issue of This Week in Rust! Rust is a programming language empowering everyone to build reliable and efficient software. This is a weekly summary of its progress and community. Want something mentioned? Tag us at @thisweekinrust.bsky.social on Bluesky or @ThisWeekinRust on mastodon.social,…
+- [RUSTSEC-2026-0707: Vulnerability in fips204](https://rustsec.org/advisories/RUSTSEC-2026-0707.html)  
+  <sub>`rustsec` · securite · score 95</sub>  
+  Compiler-introduced branches on secret coefficients on some targets
 - [RUSTSEC-2026-0693: Vulnerability in wasmtime](https://rustsec.org/advisories/RUSTSEC-2026-0693.html)  
   <sub>`rustsec` · securite · score 94</sub>  
   GC on another thread misses Wasm stack roots and corrupts GC heap leading to host panic
 - [RUSTSEC-2026-0692: Vulnerability in wasmtime](https://rustsec.org/advisories/RUSTSEC-2026-0692.html)  
   <sub>`rustsec` · securite · score 94</sub>  
   Winch: `table.copy`, `table.fill` and `table.init` desynchronise the native stack pointer, which can let a guest corrupt host memory
-- [RUSTSEC-2026-0699: Vulnerability in matrix-sdk-crypto](https://rustsec.org/advisories/RUSTSEC-2026-0699.html)  
+- [RUSTSEC-2026-0709: Vulnerability in rquickjs-sys](https://rustsec.org/advisories/RUSTSEC-2026-0709.html)  
   <sub>`rustsec` · securite · score 90</sub>  
-  Additional unverified keys are allowed in a user identity to act as a master-signing key
-- [RUSTSEC-2026-0700: Vulnerability in matrix-sdk-crypto](https://rustsec.org/advisories/RUSTSEC-2026-0700.html)  
+  `rquickjs-sys` before 0.15.0 vendors a quickjs-ng snapshot with known use-after-free bugs
+- [RUSTSEC-2026-0710: Vulnerability in orion](https://rustsec.org/advisories/RUSTSEC-2026-0710.html)  
   <sub>`rustsec` · securite · score 90</sub>  
-  An in-progress emoji (SAS) verification can be replaced with a different one
-- [RUSTSEC-2026-0702: Vulnerability in matrix-sdk-crypto](https://rustsec.org/advisories/RUSTSEC-2026-0702.html)  
+  LLVM introduces timing-vulnerable optimizations in ML-DSA&apos;s FieldElement decompose
+- [RUSTSEC-2026-0705: Vulnerability in orion](https://rustsec.org/advisories/RUSTSEC-2026-0705.html)  
   <sub>`rustsec` · securite · score 90</sub>  
-  Entering the recovery key may mark a homeserver-supplied cross-signing identity as verified
-- [RUSTSEC-2026-0701: Vulnerability in matrix-sdk-crypto](https://rustsec.org/advisories/RUSTSEC-2026-0701.html)  
-  <sub>`rustsec` · securite · score 90</sub>  
-  A malicious homeserver can inject its own master signing key during QR verification of own devices
+  Variable-time conditional-select for X25519 on some platforms
 
 ---
 
@@ -50,4 +50,4 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 - `content/digests/` — un digest par jour, publié via Zola sur GitHub Pages.
 - `notes/` — les notes écrites à la main. C'est ce qui distingue ce repo d'un lecteur RSS.
 
-Collecte quotidienne à 06:17 et 08:43 UTC · dernière trouvaille 2026-12-21 18:11 UTC
+Collecte quotidienne à 06:17 et 08:43 UTC · dernière trouvaille 2026-12-22 14:10 UTC
