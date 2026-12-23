@@ -6,7 +6,7 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 
 ---
 
-## Top de la semaine — 22 décembre 2026
+## Top de la semaine — 23 décembre 2026
 
 - [Announcing rustup 1.29.4](https://blog.rust-lang.org/2026/12/17/Rustup-1.29.4/)  
   <sub>`rust-blog` · officiel · score 105</sub>  
@@ -29,15 +29,15 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 - [RUSTSEC-2026-0692: Vulnerability in wasmtime](https://rustsec.org/advisories/RUSTSEC-2026-0692.html)  
   <sub>`rustsec` · securite · score 94</sub>  
   Winch: `table.copy`, `table.fill` and `table.init` desynchronise the native stack pointer, which can let a guest corrupt host memory
-- [RUSTSEC-2026-0709: Vulnerability in rquickjs-sys](https://rustsec.org/advisories/RUSTSEC-2026-0709.html)  
+- [RUSTSEC-2026-0717: Unsoundness in tao](https://rustsec.org/advisories/RUSTSEC-2026-0717.html)  
   <sub>`rustsec` · securite · score 90</sub>  
-  `rquickjs-sys` before 0.15.0 vendors a quickjs-ng snapshot with known use-after-free bugs
-- [RUSTSEC-2026-0710: Vulnerability in orion](https://rustsec.org/advisories/RUSTSEC-2026-0710.html)  
+  Null pointer dereference if no X11 display can be opened
+- [RUSTSEC-2026-0718: Unsoundness in croaring](https://rustsec.org/advisories/RUSTSEC-2026-0718.html)  
   <sub>`rustsec` · securite · score 90</sub>  
-  LLVM introduces timing-vulnerable optimizations in ML-DSA&apos;s FieldElement decompose
-- [RUSTSEC-2026-0705: Vulnerability in orion](https://rustsec.org/advisories/RUSTSEC-2026-0705.html)  
+  `Bitset::as_raw_mut` gave safe code mutable access to raw pointers
+- [RUSTSEC-2024-0451: Unsoundness in perpetual](https://rustsec.org/advisories/RUSTSEC-2024-0451.html)  
   <sub>`rustsec` · securite · score 90</sub>  
-  Variable-time conditional-select for X25519 on some platforms
+  Missing bounds checks and incorrect `Sync` impl in `perpetual::histogram`
 
 ---
 
@@ -50,4 +50,4 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 - `content/digests/` — un digest par jour, publié via Zola sur GitHub Pages.
 - `notes/` — les notes écrites à la main. C'est ce qui distingue ce repo d'un lecteur RSS.
 
-Collecte quotidienne à 06:17 et 08:43 UTC · dernière trouvaille 2026-12-22 16:08 UTC
+Collecte quotidienne à 06:17 et 08:43 UTC · dernière trouvaille 2026-12-23 13:55 UTC
