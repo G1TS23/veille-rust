@@ -6,11 +6,8 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 
 ---
 
-## Top de la semaine — 24 décembre 2026
+## Top de la semaine — 25 décembre 2026
 
-- [RUSTSEC-2026-0691: Vulnerability in wasmtime](https://rustsec.org/advisories/RUSTSEC-2026-0691.html)  
-  <sub>`rustsec` · securite · score 102</sub>  
-  Nested Wasm entry on an async fiber gets a fresh stack limit, guest can abort host
 - [Announcing Rust 1.101.0](https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/)  
   <sub>`rust-blog` · officiel · score 100</sub>  
   The Rust team is happy to announce a new version of Rust, 1.101.0. Rust is a programming language empowering everyone to build reliable and efficient software. If you have a previous version of Rust installed via rustup, you can get 1.101.0 with: $ rustup update stable If you don't have it already, you can get rustup…
@@ -26,18 +23,21 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 - [RUSTSEC-2026-0707: Vulnerability in fips204](https://rustsec.org/advisories/RUSTSEC-2026-0707.html)  
   <sub>`rustsec` · securite · score 95</sub>  
   Compiler-introduced branches on secret coefficients on some targets
-- [RUSTSEC-2026-0693: Vulnerability in wasmtime](https://rustsec.org/advisories/RUSTSEC-2026-0693.html)  
-  <sub>`rustsec` · securite · score 94</sub>  
-  GC on another thread misses Wasm stack roots and corrupts GC heap leading to host panic
-- [RUSTSEC-2026-0692: Vulnerability in wasmtime](https://rustsec.org/advisories/RUSTSEC-2026-0692.html)  
-  <sub>`rustsec` · securite · score 94</sub>  
-  Winch: `table.copy`, `table.fill` and `table.init` desynchronise the native stack pointer, which can let a guest corrupt host memory
 - [RUSTSEC-2026-0720: Vulnerability in etherparse](https://rustsec.org/advisories/RUSTSEC-2026-0720.html)  
   <sub>`rustsec` · securite · score 90</sub>  
   Uninitialized address buffers passed to readers in `ArpPacket::read`
 - [RUSTSEC-2026-0721: Vulnerability in etherparse](https://rustsec.org/advisories/RUSTSEC-2026-0721.html)  
   <sub>`rustsec` · securite · score 90</sub>  
   Uninitialized or stale bytes exposed during IP fragment reassembly
+- [RUSTSEC-2026-0717: Unsoundness in tao](https://rustsec.org/advisories/RUSTSEC-2026-0717.html)  
+  <sub>`rustsec` · securite · score 90</sub>  
+  Null pointer dereference if no X11 display can be opened
+- [RUSTSEC-2026-0718: Unsoundness in croaring](https://rustsec.org/advisories/RUSTSEC-2026-0718.html)  
+  <sub>`rustsec` · securite · score 90</sub>  
+  `Bitset::as_raw_mut` gave safe code mutable access to raw pointers
+- [RUSTSEC-2024-0451: Unsoundness in perpetual](https://rustsec.org/advisories/RUSTSEC-2024-0451.html)  
+  <sub>`rustsec` · securite · score 90</sub>  
+  Missing bounds checks and incorrect `Sync` impl in `perpetual::histogram`
 
 ---
 
