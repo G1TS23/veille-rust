@@ -6,7 +6,7 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 
 ---
 
-## Top de la semaine — 25 décembre 2026
+## Top de la semaine — 26 décembre 2026
 
 - [Announcing Rust 1.101.0](https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/)  
   <sub>`rust-blog` · officiel · score 100</sub>  
@@ -14,9 +14,6 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 - [This Week in Rust 683](https://this-week-in-rust.org/blog/2026/12/23/this-week-in-rust-683/)  
   <sub>`twir` · newsletter, must-read · score 100</sub>  
   Hello and welcome to another issue of This Week in Rust! Rust is a programming language empowering everyone to build reliable and efficient software. This is a weekly summary of its progress and community. Want something mentioned? Tag us at @thisweekinrust.bsky.social on Bluesky or @ThisWeekinRust on mastodon.social,…
-- [crates.io: API changes for crate versions](https://blog.rust-lang.org/2026/12/18/crates-io-api-crate-versions/)  
-  <sub>`rust-blog` · officiel · score 100</sub>  
-  TL;DR On 2027-02-01, GET /api/v1/crates/{name} will stop returning versions, keywords and categories by default. On the same day, GET /api/v1/crates/{name}/versions will always be paginated, with 10 versions per page by default. API clients that ignore meta.next_page will silently miss versions after this change. If…
 - [Rust 1.101.0](https://github.com/rust-lang/rust/releases/tag/1.101.0)  
   <sub>`rustc-releases` · release · score 95</sub>  
   Language Stabilize the #\[optimize\] attribute, which lets you hint the compiler to optimize an individual function for size or speed, or to reduce optimizations with none (similar to -Copt-level=0). The attribute also applies to closures defined inside the annotated function. Allow unary operand types to be inferred…
@@ -38,6 +35,9 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 - [RUSTSEC-2024-0451: Unsoundness in perpetual](https://rustsec.org/advisories/RUSTSEC-2024-0451.html)  
   <sub>`rustsec` · securite · score 90</sub>  
   Missing bounds checks and incorrect `Sync` impl in `perpetual::histogram`
+- [RUSTSEC-2026-0716: Vulnerability in ammonia](https://rustsec.org/advisories/RUSTSEC-2026-0716.html)  
+  <sub>`rustsec` · securite · score 90</sub>  
+  Incorrect handling of namespaces on `set` tag leads to XSS
 
 ---
 
@@ -50,4 +50,4 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 - `content/digests/` — un digest par jour, publié via Zola sur GitHub Pages.
 - `notes/` — les notes écrites à la main. C'est ce qui distingue ce repo d'un lecteur RSS.
 
-Collecte quotidienne à 06:17 et 08:43 UTC · dernière trouvaille 2026-12-24 15:55 UTC
+Collecte quotidienne à 06:17 et 08:43 UTC · dernière trouvaille 2026-12-26 13:14 UTC
