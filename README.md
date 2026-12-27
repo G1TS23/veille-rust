@@ -6,7 +6,7 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 
 ---
 
-## Top de la semaine — 26 décembre 2026
+## Top de la semaine — 27 décembre 2026
 
 - [Announcing Rust 1.101.0](https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/)  
   <sub>`rust-blog` · officiel · score 100</sub>  
@@ -20,24 +20,24 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 - [RUSTSEC-2026-0707: Vulnerability in fips204](https://rustsec.org/advisories/RUSTSEC-2026-0707.html)  
   <sub>`rustsec` · securite · score 95</sub>  
   Compiler-introduced branches on secret coefficients on some targets
+- [RUSTSEC-2026-0722: Unsoundness in iceoryx2-bb-container](https://rustsec.org/advisories/RUSTSEC-2026-0722.html)  
+  <sub>`rustsec` · securite · score 90</sub>  
+  Integer overflow allows an out-of-bounds copy in `String::remove_range`
+- [RUSTSEC-2026-0723: Unsoundness in iceoryx2-bb-container](https://rustsec.org/advisories/RUSTSEC-2026-0723.html)  
+  <sub>`rustsec` · securite · score 90</sub>  
+  Possible double-free on unwind in `Vector::truncate`
+- [RUSTSEC-2026-0724: Vulnerability in zbus](https://rustsec.org/advisories/RUSTSEC-2026-0724.html)  
+  <sub>`rustsec` · securite · score 90</sub>  
+  A message with an unknown header field can cut a program off from D-Bus
+- [RUSTSEC-2026-0725: Unsoundness in z3](https://rustsec.org/advisories/RUSTSEC-2026-0725.html)  
+  <sub>`rustsec` · securite · score 90</sub>  
+  Use-after-free when objects from two contexts are mixed
 - [RUSTSEC-2026-0720: Vulnerability in etherparse](https://rustsec.org/advisories/RUSTSEC-2026-0720.html)  
   <sub>`rustsec` · securite · score 90</sub>  
   Uninitialized address buffers passed to readers in `ArpPacket::read`
 - [RUSTSEC-2026-0721: Vulnerability in etherparse](https://rustsec.org/advisories/RUSTSEC-2026-0721.html)  
   <sub>`rustsec` · securite · score 90</sub>  
   Uninitialized or stale bytes exposed during IP fragment reassembly
-- [RUSTSEC-2026-0717: Unsoundness in tao](https://rustsec.org/advisories/RUSTSEC-2026-0717.html)  
-  <sub>`rustsec` · securite · score 90</sub>  
-  Null pointer dereference if no X11 display can be opened
-- [RUSTSEC-2026-0718: Unsoundness in croaring](https://rustsec.org/advisories/RUSTSEC-2026-0718.html)  
-  <sub>`rustsec` · securite · score 90</sub>  
-  `Bitset::as_raw_mut` gave safe code mutable access to raw pointers
-- [RUSTSEC-2024-0451: Unsoundness in perpetual](https://rustsec.org/advisories/RUSTSEC-2024-0451.html)  
-  <sub>`rustsec` · securite · score 90</sub>  
-  Missing bounds checks and incorrect `Sync` impl in `perpetual::histogram`
-- [RUSTSEC-2026-0716: Vulnerability in ammonia](https://rustsec.org/advisories/RUSTSEC-2026-0716.html)  
-  <sub>`rustsec` · securite · score 90</sub>  
-  Incorrect handling of namespaces on `set` tag leads to XSS
 
 ---
 
@@ -50,4 +50,4 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 - `content/digests/` — un digest par jour, publié via Zola sur GitHub Pages.
 - `notes/` — les notes écrites à la main. C'est ce qui distingue ce repo d'un lecteur RSS.
 
-Collecte quotidienne à 06:17 et 08:43 UTC · dernière trouvaille 2026-12-26 13:14 UTC
+Collecte quotidienne à 06:17 et 08:43 UTC · dernière trouvaille 2026-12-27 13:26 UTC
