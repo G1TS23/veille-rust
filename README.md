@@ -6,7 +6,7 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 
 ---
 
-## Top de la semaine — 28 décembre 2026
+## Top de la semaine — 29 décembre 2026
 
 - [Announcing Rust 1.101.0](https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/)  
   <sub>`rust-blog` · officiel · score 100</sub>  
@@ -17,27 +17,27 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 - [Rust 1.101.0](https://github.com/rust-lang/rust/releases/tag/1.101.0)  
   <sub>`rustc-releases` · release · score 95</sub>  
   Language Stabilize the #\[optimize\] attribute, which lets you hint the compiler to optimize an individual function for size or speed, or to reduce optimizations with none (similar to -Copt-level=0). The attribute also applies to closures defined inside the annotated function. Allow unary operand types to be inferred…
-- [RUSTSEC-2026-0707: Vulnerability in fips204](https://rustsec.org/advisories/RUSTSEC-2026-0707.html)  
-  <sub>`rustsec` · securite · score 95</sub>  
-  Compiler-introduced branches on secret coefficients on some targets
+- [RUSTSEC-2026-0730: Vulnerability in tiny_http](https://rustsec.org/advisories/RUSTSEC-2026-0730.html)  
+  <sub>`rustsec` · securite · score 90</sub>  
+  HTTP request smuggling because the value of `Transfer-Encoding` is ignored
+- [RUSTSEC-2026-0729: Vulnerability in tiny_http](https://rustsec.org/advisories/RUSTSEC-2026-0729.html)  
+  <sub>`rustsec` · securite · score 90</sub>  
+  HTTP header injection because CR and LF are accepted in header values
+- [RUSTSEC-2026-0731: Unsoundness in libgit2-sys](https://rustsec.org/advisories/RUSTSEC-2026-0731.html)  
+  <sub>`rustsec` · securite · score 90</sub>  
+  Heap buffer over-read in `git_submodule_lookup` for a name made only of `/`
+- [RUSTSEC-2026-0726: Vulnerability in wsts](https://rustsec.org/advisories/RUSTSEC-2026-0726.html)  
+  <sub>`rustsec` · securite · score 90</sub>  
+  Coordinators accept DKG commitments for parties the sender does not own
+- [RUSTSEC-2026-0727: Vulnerability in wsts](https://rustsec.org/advisories/RUSTSEC-2026-0727.html)  
+  <sub>`rustsec` · securite · score 90</sub>  
+  FIRE coordinator can report a different key than the one its signers hold
+- [RUSTSEC-2026-0728: Vulnerability in zlink](https://rustsec.org/advisories/RUSTSEC-2026-0728.html)  
+  <sub>`rustsec` · securite · score 90</sub>  
+  Clients can stop a Varlink service, or keep its other clients waiting
 - [RUSTSEC-2026-0722: Unsoundness in iceoryx2-bb-container](https://rustsec.org/advisories/RUSTSEC-2026-0722.html)  
   <sub>`rustsec` · securite · score 90</sub>  
   Integer overflow allows an out-of-bounds copy in `String::remove_range`
-- [RUSTSEC-2026-0723: Unsoundness in iceoryx2-bb-container](https://rustsec.org/advisories/RUSTSEC-2026-0723.html)  
-  <sub>`rustsec` · securite · score 90</sub>  
-  Possible double-free on unwind in `Vector::truncate`
-- [RUSTSEC-2026-0724: Vulnerability in zbus](https://rustsec.org/advisories/RUSTSEC-2026-0724.html)  
-  <sub>`rustsec` · securite · score 90</sub>  
-  A message with an unknown header field can cut a program off from D-Bus
-- [RUSTSEC-2026-0725: Unsoundness in z3](https://rustsec.org/advisories/RUSTSEC-2026-0725.html)  
-  <sub>`rustsec` · securite · score 90</sub>  
-  Use-after-free when objects from two contexts are mixed
-- [RUSTSEC-2026-0720: Vulnerability in etherparse](https://rustsec.org/advisories/RUSTSEC-2026-0720.html)  
-  <sub>`rustsec` · securite · score 90</sub>  
-  Uninitialized address buffers passed to readers in `ArpPacket::read`
-- [RUSTSEC-2026-0721: Vulnerability in etherparse](https://rustsec.org/advisories/RUSTSEC-2026-0721.html)  
-  <sub>`rustsec` · securite · score 90</sub>  
-  Uninitialized or stale bytes exposed during IP fragment reassembly
 
 ---
 
@@ -50,4 +50,4 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 - `content/digests/` — un digest par jour, publié via Zola sur GitHub Pages.
 - `notes/` — les notes écrites à la main. C'est ce qui distingue ce repo d'un lecteur RSS.
 
-Collecte quotidienne à 06:17 et 08:43 UTC · dernière trouvaille 2026-12-28 16:48 UTC
+Collecte quotidienne à 06:17 et 08:43 UTC · dernière trouvaille 2026-12-29 15:06 UTC
