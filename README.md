@@ -6,7 +6,7 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 
 ---
 
-## Top de la semaine — 29 décembre 2026
+## Top de la semaine — 30 décembre 2026
 
 - [Announcing Rust 1.101.0](https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/)  
   <sub>`rust-blog` · officiel · score 100</sub>  
@@ -17,27 +17,27 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 - [Rust 1.101.0](https://github.com/rust-lang/rust/releases/tag/1.101.0)  
   <sub>`rustc-releases` · release · score 95</sub>  
   Language Stabilize the #\[optimize\] attribute, which lets you hint the compiler to optimize an individual function for size or speed, or to reduce optimizations with none (similar to -Copt-level=0). The attribute also applies to closures defined inside the annotated function. Allow unary operand types to be inferred…
-- [RUSTSEC-2026-0732: cggmp21 is unmaintained](https://rustsec.org/advisories/RUSTSEC-2026-0732.html)  
+- [RUSTSEC-2026-0742: http-types is unmaintained](https://rustsec.org/advisories/RUSTSEC-2026-0742.html)  
   <sub>`rustsec` · securite · score 90</sub>  
-  CGGMP21 Maintainance Notice
-- [RUSTSEC-2026-0730: Vulnerability in tiny_http](https://rustsec.org/advisories/RUSTSEC-2026-0730.html)  
+  `http-types` is unmaintained
+- [RUSTSEC-2026-0733: Vulnerability in eventsource-stream](https://rustsec.org/advisories/RUSTSEC-2026-0733.html)  
   <sub>`rustsec` · securite · score 90</sub>  
-  HTTP request smuggling because the value of `Transfer-Encoding` is ignored
-- [RUSTSEC-2026-0729: Vulnerability in tiny_http](https://rustsec.org/advisories/RUSTSEC-2026-0729.html)  
+  Panic when a stream starts with a UTF-8 byte order mark
+- [RUSTSEC-2026-0734: Vulnerability in rar](https://rustsec.org/advisories/RUSTSEC-2026-0734.html)  
   <sub>`rustsec` · securite · score 90</sub>  
-  HTTP header injection because CR and LF are accepted in header values
-- [RUSTSEC-2026-0731: Unsoundness in libgit2-sys](https://rustsec.org/advisories/RUSTSEC-2026-0731.html)  
+  Path traversal in `Archive::extract_all`
+- [RUSTSEC-2026-0735: Vulnerability in cggmp24](https://rustsec.org/advisories/RUSTSEC-2026-0735.html)  
   <sub>`rustsec` · securite · score 90</sub>  
-  Heap buffer over-read in `git_submodule_lookup` for a name made only of `/`
-- [RUSTSEC-2026-0726: Vulnerability in wsts](https://rustsec.org/advisories/RUSTSEC-2026-0726.html)  
+  Range Zero-Knowledge proof can be skipped during the presignature generation
+- [RUSTSEC-2026-0738: Vulnerability in cggmp24](https://rustsec.org/advisories/RUSTSEC-2026-0738.html)  
   <sub>`rustsec` · securite · score 90</sub>  
-  Coordinators accept DKG commitments for parties the sender does not own
-- [RUSTSEC-2026-0727: Vulnerability in wsts](https://rustsec.org/advisories/RUSTSEC-2026-0727.html)  
+  Ring-Pedersen parameters Zero-Knowledge proof can be forged
+- [RUSTSEC-2026-0740: Vulnerability in zbus](https://rustsec.org/advisories/RUSTSEC-2026-0740.html)  
   <sub>`rustsec` · securite · score 90</sub>  
-  FIRE coordinator can report a different key than the one its signers hold
-- [RUSTSEC-2026-0728: Vulnerability in zlink](https://rustsec.org/advisories/RUSTSEC-2026-0728.html)  
+  One message can cut a program off from D-Bus or use up its memory
+- [RUSTSEC-2026-0741: Vulnerability in zvariant](https://rustsec.org/advisories/RUSTSEC-2026-0741.html)  
   <sub>`rustsec` · securite · score 90</sub>  
-  Clients can stop a Varlink service, or keep its other clients waiting
+  Untrusted data can use up memory or cause a panic
 
 ---
 
@@ -50,4 +50,4 @@ Veille automatisée sur l'écosystème Rust : 13 sources agrégées chaque jour 
 - `content/digests/` — un digest par jour, publié via Zola sur GitHub Pages.
 - `notes/` — les notes écrites à la main. C'est ce qui distingue ce repo d'un lecteur RSS.
 
-Collecte quotidienne à 06:17 et 08:43 UTC · dernière trouvaille 2026-12-29 16:45 UTC
+Collecte quotidienne à 06:17 et 08:43 UTC · dernière trouvaille 2026-12-30 14:26 UTC
